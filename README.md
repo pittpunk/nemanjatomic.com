@@ -1,4 +1,4 @@
-# nemanjatomicmsis.com
+# nemanjatomic.com
 
 Personal professional site for Nemanja Tomić — a static, zero-dependency site
 (plain HTML/CSS, no build step) designed for GitHub Pages.
@@ -27,19 +27,19 @@ python -m http.server 8000
 ## Deploy to GitHub Pages
 
 1. **Create the repo.** On GitHub (account `pittpunk`), create a new **public**
-   repository named `nemanjatomicmsis.com` (any name works; this one is self-documenting).
+   repository named `nemanjatomic.com` (matches the domain).
 
 2. **Push this folder:**
 
    ```powershell
-   git remote add origin https://github.com/pittpunk/nemanjatomicmsis.com.git
+   git remote add origin https://github.com/pittpunk/nemanjatomic.com.git
    git push -u origin main
    ```
 
 3. **Enable Pages.** Repo → Settings → Pages → Source: *Deploy from a branch* →
    Branch `main`, folder `/ (root)` → Save.
 
-4. **Custom domain.** In the same Pages settings, enter `nemanjatomicmsis.com` under
+4. **Custom domain.** In the same Pages settings, enter `nemanjatomic.com` under
    Custom domain (the `CNAME` file in this repo keeps it set across deploys).
    Check **Enforce HTTPS** once the certificate is issued (can take ~15 minutes
    after DNS is correct).
@@ -59,14 +59,14 @@ Add these records:
 | A | `@` | `185.199.111.153` |
 | CNAME | `www` | `pittpunk.github.io` |
 
-## Email: contact@nemanjatomicmsis.com
+## Email: contact@nemanjatomic.com
 
-The site displays `contact@nemanjatomicmsis.com`. Set up free forwarding to your
+The site displays `contact@nemanjatomic.com`. Set up free forwarding to your
 real inbox:
 
 **Option A — Cloudflare Email Routing (recommended if DNS is on Cloudflare):**
 Cloudflare dashboard → Email → Email Routing → create address
-`contact@nemanjatomicmsis.com` → forward to your personal inbox. Cloudflare adds
+`contact@nemanjatomic.com` → forward to your personal inbox. Cloudflare adds
 the MX/TXT records automatically.
 
 **Option B — ImprovMX (works with any registrar):**
