@@ -26,13 +26,13 @@ python -m http.server 8000
 
 ## Deploy to GitHub Pages
 
-1. **Create the repo.** On GitHub (account `NemanjaTomicIT`), create a new **public**
+1. **Create the repo.** On GitHub (account `pittpunk`), create a new **public**
    repository named `nemanjatomicmsis.com` (any name works; this one is self-documenting).
 
 2. **Push this folder:**
 
    ```powershell
-   git remote add origin https://github.com/NemanjaTomicIT/nemanjatomicmsis.com.git
+   git remote add origin https://github.com/pittpunk/nemanjatomicmsis.com.git
    git push -u origin main
    ```
 
@@ -57,7 +57,7 @@ Add these records:
 | A | `@` | `185.199.109.153` |
 | A | `@` | `185.199.110.153` |
 | A | `@` | `185.199.111.153` |
-| CNAME | `www` | `nemanjatomicit.github.io` |
+| CNAME | `www` | `pittpunk.github.io` |
 
 ## Email: contact@nemanjatomicmsis.com
 
